@@ -1,1 +1,1 @@
-Welcome to the hieradata wiki!
+Welcome to the [hieradata](https://github.com/keysersoze206/hieradata/wiki) wiki!
